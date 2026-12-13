@@ -10,6 +10,7 @@ Software engineer and data engineer at Infosys, working on Apple Maps’ interna
 
 **Hyderabad, India** · **3 years building production platforms**
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-View%20live-2563eb?style=for-the-badge)](https://mohdayankhan999.github.io/portfolio/)
 [![GitHub](https://img.shields.io/badge/GitHub-mohdayankhan999-24292f?style=for-the-badge&logo=github)](https://github.com/mohdayankhan999)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mohammadayankhan999-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/mohammadayankhan999/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-mohdayankhan999-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/mohdayankhan999/)
